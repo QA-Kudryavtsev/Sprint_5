@@ -1,0 +1,31 @@
+from selenium.webdriver.common.by import By
+
+LOGIN_REG_BUTTON = (By.XPATH, "//button[text()='Вход и регистрация']")
+PLACE_AD_BUTTON = (By.XPATH, "//button[text()='Разместить объявление']")
+USER_AVATAR = (By.CSS_SELECTOR, ".svgSmall")
+USER_NAME = (By.CSS_SELECTOR, ".profileText.name")
+LOGOUT_BUTTON = (By.XPATH, "//button[text()='Выйти']")
+MODAL_TITLE = (By.XPATH, "//h1[contains(text(),'Чтобы разместить объявление, авторизуйтесь')]")
+
+NO_ACCOUNT_BUTTON = (By.XPATH, "//button[text()='Нет аккаунта']")
+EMAIL_INPUT = (By.NAME, "email")
+PASSWORD_INPUT = (By.NAME, "password")
+CONFIRM_PASSWORD_INPUT = (By.NAME, "submitPassword")
+ERROR_EMAIL_INPUT = (By.CSS_SELECTOR, ".input_inputError__fLUP9")
+ERROR_PASSWORD_INPUT = (By.CSS_SELECTOR, ".input_inputError__fLUP9")
+ERROR_CONFIRM_PASSWORD_INPUT = (By.CSS_SELECTOR, ".input_inputError__fLUP9")
+LOGIN_BUTTON = (By.XPATH, "//button[text()='Войти']")
+CREATE_ACCOUNT_BUTTON = (By.XPATH, "//button[text()='Создать аккаунт']")
+ERROR_MESSAGE = (By.XPATH, ".//span[text()='Ошибка']")
+
+TITLE_INPUT = (By.XPATH, "//input[@name='name']")
+DESCRIPTION_INPUT = (By.XPATH, "//textarea[@name='description']")
+PRICE_INPUT = (By.NAME, "price")
+CATEGORY_DROPDOWN = (By.XPATH, "(//button[contains(@class, 'dropDownMenu_arrowDown')])[1]")
+CATEGORY_ADD = (By.XPATH, "//span[text()='Технологии']")
+CITY_DROPDOWN = (By.XPATH, "(//button[contains(@class, 'dropDownMenu_arrowDown')])[2]")
+CITY_ADD = (By.XPATH, "//span[text()='Екатеринбург']")
+CONDITION_NEW = (By.CSS_SELECTOR, "div.radioUnput_inputRegular__FbVbr")
+PUBLISH_BUTTON = (By.XPATH, "//button[text()='Опубликовать']")
+
+AD_TITLE = (By.XPATH, "//img[@alt='Смартфон']")
